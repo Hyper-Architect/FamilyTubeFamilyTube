@@ -1,0 +1,30 @@
+# Android build files
+.gradle/
+build/
+**/build/
+*.apk
+*.aab
+
+# Local Android SDK settings
+local.properties
+
+# IDE files
+.idea/
+*.iml
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.java.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Signing keys and credentials
+*.keystore
+*.jks
+*.p12
+*.pem
+*.keyMainActivity-v1-backup.java
